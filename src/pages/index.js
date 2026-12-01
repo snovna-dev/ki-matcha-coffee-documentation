@@ -1,10 +1,10 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
-import useBaseUrl from '@docusaurus/useBaseUrl';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import styles from './index.module.css';
+
+const apkUrl = 'https://drive.google.com/file/d/1FXNeyo04LR5WjUgQ05_6CY4fYutnS3st/view?usp=sharing';
 
 function Icon({name, size = 22}) {
   const common = {fill: 'none', stroke: 'currentColor', strokeWidth: 1.7, strokeLinecap: 'round', strokeLinejoin: 'round'};
@@ -51,10 +51,6 @@ function DashboardPreview() {
 }
 
 export default function Home() {
-  const {siteConfig} = useDocusaurusContext();
-  const apkUrl = useBaseUrl('/descargas/ki-matcha-coffee.apk');
-  const apkAvailable = siteConfig.customFields.apkAvailable;
-
   return <Layout title="Inicio" description="Manual y descarga de la aplicación Ki Matcha Coffee">
     <main>
       <section className={styles.hero}>
@@ -94,9 +90,8 @@ export default function Home() {
           <span className={styles.sectionKicker}>KI MATCHA COFFEE PARA ANDROID</span>
           <Heading as="h2" id="descarga">Lleva tu inventario contigo.</Heading>
           <p>Descarga la aplicación en tu dispositivo Android y consulta tu información donde la necesites.</p>
-          {apkAvailable ? <a className={styles.downloadButton} href={apkUrl} download="ki-matcha-coffee.apk"><Icon name="download" size={19}/> Descargar APK para Android</a>
-            : <button className={styles.downloadButton} type="button" disabled><Icon name="download" size={19}/> Descarga disponible pronto</button>}
-          <p className={styles.downloadHint}>{apkAvailable ? 'Abre el archivo descargado y sigue las indicaciones de instalación de Android.' : 'La aplicación aún no está disponible para descargar desde esta página.'}</p>
+          <a className={styles.downloadButton} href={apkUrl}><Icon name="download" size={19}/> Descargar APK para Android</a>
+          <p className={styles.downloadHint}>Abre el enlace de Google Drive y descarga la APK para instalarla en tu dispositivo.</p>
           <Link to="/manual/primeros-pasos">Ver instrucciones de instalación</Link>
         </div>
         <div className={styles.downloadIllustration} aria-hidden="true"><div className={styles.phone}><Icon name="mobile" size={46}/><span><Icon name="leaf" size={30}/></span><b>Ki Matcha</b><small>COFFEE</small></div><div className={styles.smallCircle}><Icon name="check" size={22}/></div></div>

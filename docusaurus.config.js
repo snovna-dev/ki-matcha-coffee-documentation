@@ -1,9 +1,3 @@
-const fs = require('node:fs');
-const path = require('node:path');
-
-const apkPath = path.join(__dirname, 'static', 'descargas', 'ki-matcha-coffee.apk');
-const apkAvailable = fs.existsSync(apkPath) && fs.statSync(apkPath).isFile() && fs.statSync(apkPath).size > 0;
-
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Ki Matcha Coffee',
@@ -15,7 +9,6 @@ const config = {
   onBrokenAnchors: 'throw',
   markdown: {hooks: {onBrokenMarkdownLinks: 'throw'}},
   i18n: {defaultLocale: 'es', locales: ['es']},
-  customFields: {apkAvailable},
   presets: [
     ['classic', {
       docs: {sidebarPath: require.resolve('./sidebars.js'), routeBasePath: 'manual'},

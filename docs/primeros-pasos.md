@@ -6,11 +6,11 @@ sidebar_label: Instalación e ingreso
 ## Instalar en Android
 
 1. Desde el celular, abre la [página principal](/) y busca **Ki Matcha Coffee para Android**.
-2. Cuando esté disponible, selecciona **Descargar APK para Android** y espera a que finalice la descarga.
+2. Selecciona **Descargar APK para Android**. Se abrirá Google Drive; allí descarga el archivo y espera a que finalice la descarga.
 3. Abre el archivo descargado. Android puede pedirte autorización para instalar aplicaciones desde el navegador o el gestor de archivos; sigue las instrucciones que aparezcan en el dispositivo.
 4. Completa la instalación y abre **Ki Matcha Coffee**.
 
-Si el botón indica que la descarga estará disponible pronto, solicita el instalador a la persona responsable de la aplicación.
+Si Google Drive indica que necesitas acceso, solicita los permisos a la persona responsable de la aplicación.
 
 ## Iniciar sesión
 
