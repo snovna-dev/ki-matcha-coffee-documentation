@@ -4,7 +4,7 @@ import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import styles from './index.module.css';
 
-const apkUrl = 'https://drive.google.com/file/d/1FXNeyo04LR5WjUgQ05_6CY4fYutnS3st/view?usp=sharing';
+const apkUrl = 'https://drive.google.com/drive/folders/1zoAiZjH4VOJ8knQOpCwkdOcumDQEekMj?usp=sharing';
 
 function Icon({name, size = 22}) {
   const common = {fill: 'none', stroke: 'currentColor', strokeWidth: 1.7, strokeLinecap: 'round', strokeLinejoin: 'round'};
