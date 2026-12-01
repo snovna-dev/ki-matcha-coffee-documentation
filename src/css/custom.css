@@ -1,0 +1,41 @@
+:root {
+  --ifm-color-primary: #335740;
+  --ifm-color-primary-dark: #2e4e3a;
+  --ifm-color-primary-darker: #2b4a36;
+  --ifm-color-primary-darkest: #233c2c;
+  --ifm-color-primary-light: #386046;
+  --ifm-color-primary-lighter: #3b644a;
+  --ifm-color-primary-lightest: #426e52;
+  --ifm-font-family-base: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --ifm-heading-font-family: 'Segoe UI', system-ui, sans-serif;
+  --ifm-font-size-base: 16px;
+  --ifm-font-color-base: #1f2924;
+  --ifm-background-color: #fffefa;
+  --ifm-navbar-background-color: #fffefa;
+  --ifm-navbar-shadow: 0 1px 0 rgba(31, 57, 41, .08);
+  --ifm-link-color: #335740;
+  --ifm-menu-color-active: #244d34;
+  --ifm-code-font-size: 90%;
+}
+html { scroll-behavior: smooth; }
+body { color: #1f2924; }
+.navbar { height: 72px; }
+.navbar__inner { max-width: 1230px; margin: 0 auto; }
+.navbar__brand { gap: .3rem; font-weight: 750; letter-spacing: -.025em; }
+.navbar__logo { display: grid; place-items: center; width: 36px; height: 36px; padding: 7px; background: #335740; border-radius: 10px; }
+.navbar__logo img { width: 100%; height: 100%; object-fit: contain; }
+.navbar__link { font-weight: 600; color: #364a3d; }
+.footer { border-top: 1px solid #e0e8df; background: #f2f5ef; color: #536359; }
+.footer__title { color: #294b37; }
+.footer__link-item { color: #52675a; }
+.theme-doc-sidebar-container { background: #fafbf7; }
+.theme-doc-markdown h1 { color: #173e2a; letter-spacing: -.035em; }
+.theme-doc-markdown h2 { margin-top: 2.2rem; color: #284d37; letter-spacing: -.025em; }
+.theme-doc-markdown p, .theme-doc-markdown li { line-height: 1.75; }
+.theme-doc-markdown table { display: table; width: 100%; }
+.theme-doc-markdown th { background: #edf3eb; color: #244431; }
+.theme-doc-markdown th, .theme-doc-markdown td { border-color: #dce7db; }
+.theme-doc-markdown a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.menu__link--active:not(.menu__link--sublist) { background: #e5eee3; }
+.pagination-nav__link { border-radius: 14px; border-color: #d9e5d9; }
+@media (max-width: 767px) { .theme-doc-markdown table { display: block; overflow-x: auto; } }

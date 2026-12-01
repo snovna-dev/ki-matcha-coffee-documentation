@@ -1,0 +1,69 @@
+.hero { overflow: hidden; background: #183d2b; color: #fff; }
+.heroInner { max-width: 1200px; min-height: 575px; margin: 0 auto; padding: 88px 28px 80px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 65px; }
+.heroCopy { position: relative; z-index: 1; }
+.kicker { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; color: #d9e8c9; background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.12); border-radius: 40px; font-size: .72rem; font-weight: 750; letter-spacing: .12em; }
+.hero h1 { margin: 24px 0 19px; color: #fff; font-size: clamp(2.8rem, 5vw, 4.8rem); line-height: 1.06; letter-spacing: -.06em; font-weight: 750; }
+.hero h1 em { color: #c8dda7; font-family: Georgia, serif; font-weight: 400; letter-spacing: -.055em; }
+.heroCopy > p { max-width: 490px; margin: 0; color: #dce8dc; font-size: 1.1rem; line-height: 1.75; }
+.heroActions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 29px; }
+.primaryButton, .secondaryButton, .downloadButton { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 49px; padding: 12px 20px; border-radius: 10px; font: inherit; font-weight: 700; text-decoration: none; transition: transform .15s, background .15s; }
+.primaryButton { background: #e4edce; color: #203e2a; }
+.primaryButton:hover { background: #f0f5e4; color: #203e2a; text-decoration: none; transform: translateY(-1px); }
+.secondaryButton { border: 1px solid #799383; color: #fff; }
+.secondaryButton:hover { color: #fff; background: rgba(255,255,255,.08); text-decoration: none; }
+.heroNote { margin-top: 28px; display: flex; align-items: center; gap: 9px; color: #c9d9cb; font-size: .86rem; }
+.noteIcon { display: grid; place-items: center; width: 22px; height: 22px; color: #d8e9c7; border: 1px solid #7b9a80; border-radius: 50%; }
+.heroArtwork { min-height: 405px; position: relative; display: grid; place-items: center; }
+.orbOne, .orbTwo { position: absolute; border-radius: 50%; pointer-events: none; }
+.orbOne { width: 390px; height: 390px; background: #2e5a3b; opacity: .65; }
+.orbTwo { width: 310px; height: 310px; border: 1px solid #699069; transform: translate(55px,-35px); opacity: .55; }
+.preview { width: 290px; position: relative; z-index: 1; overflow: hidden; border: 7px solid #f4f7ef; border-radius: 26px; background: #f4f6f0; color: #23352a; box-shadow: 0 26px 70px rgba(4,24,13,.32); transform: rotate(3deg); }
+.previewTop { height: 68px; padding: 12px 15px; display: flex; align-items: center; justify-content: space-between; color: #fff; background: #274e36; }
+.previewBrand { display: flex; align-items: center; gap: 9px; font-size: .86rem; font-weight: 700; line-height: 1.05; }
+.previewBrand small { font-size: .66rem; font-weight: 400; }
+.previewLeaf { display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid #77967d; border-radius: 10px; }
+.previewCircle { display: grid; place-items: center; width: 27px; height: 27px; background: #57755d; border-radius: 50%; font-size: .7rem; }
+.previewBody { padding: 22px 17px 18px; }
+.previewEyebrow { display: block; color: #7b9180; font-size: .57rem; font-weight: 800; letter-spacing: .1em; }
+.previewBody > strong { display: block; margin-top: 5px; font-size: 1.1rem; }
+.previewBody > p { margin: 4px 0 15px; color: #78867a; font-size: .66rem; }
+.previewGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.previewGrid > div { min-height: 90px; padding: 11px; display: flex; flex-direction: column; justify-content: space-between; background: #fff; border: 1px solid #e3ebe1; border-radius: 10px; }
+.previewGrid span { color: #52755a; }
+.previewGrid b { color: #33493a; font-size: .68rem; line-height: 1.3; }
+.previewStatus { display: flex; align-items: center; gap: 6px; margin-top: 12px; padding: 8px; color: #4e7956; background: #e6f1df; border-radius: 8px; font-size: .63rem; font-weight: 650; }
+.floatLabel { display: flex; align-items: center; gap: 10px; position: absolute; right: -5px; bottom: 25px; z-index: 2; padding: 13px 15px; color: #2c4d36; background: #fffefa; border-radius: 12px; box-shadow: 0 12px 35px rgba(3,29,11,.22); }
+.floatLabel > span { display: grid; place-items: center; width: 35px; height: 35px; background: #e7efda; border-radius: 50%; }
+.floatLabel b, .floatLabel small { display: block; }
+.floatLabel b { font-size: .73rem; }.floatLabel small { margin-top: 3px; color: #778478; font-size: .65rem; }
+.guideSection { max-width: 1200px; margin: 0 auto; padding: 86px 28px 72px; }
+.sectionHeader { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 29px; }
+.sectionKicker { display: block; color: #72906e; font-size: .72rem; font-weight: 800; letter-spacing: .13em; }
+.sectionHeader h2, .downloadCopy h2 { margin: 9px 0 0; color: #203e2b; font-size: clamp(1.9rem, 3vw, 2.7rem); letter-spacing: -.045em; line-height: 1.15; }
+.sectionHeader > p { max-width: 380px; margin: 0 0 3px; color: #6a7b6d; line-height: 1.65; }
+.guideGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+.guideCard { min-height: 260px; display: flex; flex-direction: column; padding: 24px; background: #fff; border: 1px solid #e0e9df; border-radius: 16px; box-shadow: 0 8px 25px rgba(29,59,36,.04); }
+.guideIcon { display: grid; place-items: center; width: 46px; height: 46px; color: #335f40; background: #edf3e6; border-radius: 12px; }
+.cardEyebrow { margin-top: 21px; color: #7d9180; font-size: .73rem; font-weight: 700; }
+.guideCard h3 { margin: 5px 0 9px; color: #264632; font-size: 1.08rem; letter-spacing: -.02em; }
+.guideCard p { margin: 0 0 20px; color: #68776b; font-size: .9rem; line-height: 1.6; }
+.cardLink { margin-top: auto; color: #335f40; font-size: .88rem; font-weight: 700; }
+.allGuides { margin-top: 23px; text-align: right; font-weight: 700; }
+.downloadSection { max-width: 1144px; margin: 0 auto 85px; padding: 54px 65px; display: grid; grid-template-columns: 1fr 260px; align-items: center; gap: 40px; background: #edf3e6; border: 1px solid #dce8d6; border-radius: 20px; scroll-margin-top: 90px; }
+.downloadCopy > p { max-width: 540px; color: #5b7060; line-height: 1.7; }
+.downloadCopy h2 { margin-bottom: 14px; }
+.downloadButton { margin-top: 8px; background: #335740; color: #fff; border: 0; cursor: pointer; }
+.downloadButton:hover:not(:disabled) { color: #fff; background: #264a33; text-decoration: none; }
+.downloadButton:disabled { color: #d4dfd5; background: #819585; cursor: not-allowed; }
+.downloadCopy .downloadHint { margin: 14px 0 8px; color: #667b6a; font-size: .85rem; }
+.downloadCopy > a:last-child { font-weight: 700; font-size: .9rem; }
+.downloadIllustration { position: relative; display: grid; place-items: center; }
+.phone { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; width: 147px; height: 212px; color: #e7f0db; background: #315b3d; border: 6px solid #244c32; border-radius: 24px; box-shadow: 0 17px 35px rgba(44,79,48,.16); }
+.phone > svg { display: none; }.phone span { margin-bottom: 7px; }.phone b { color: white; font-size: .9rem; }.phone small { color: #cfe1c5; font-size: .6rem; letter-spacing: .17em; }
+.smallCircle { position: absolute; right: 35px; bottom: 25px; width: 42px; height: 42px; display: grid; place-items: center; color: #315b3d; background: #fff; border-radius: 50%; box-shadow: 0 6px 18px rgba(40,74,46,.13); }
+@media (max-width: 996px) { .heroInner { gap: 20px; }.guideGrid { grid-template-columns: repeat(2, 1fr); }.floatLabel { right: 0; } }
+@media (max-width: 700px) {
+  .heroInner { grid-template-columns: 1fr; padding: 60px 24px 50px; gap: 25px; }.hero h1 { font-size: 3.1rem; }.heroArtwork { min-height: 360px; }.orbOne { width: 310px; height: 310px; }.orbTwo { width: 255px; height: 255px; }.preview { width: 260px; }.floatLabel { right: 0; bottom: 8px; }
+  .guideSection { padding: 62px 22px; }.sectionHeader { display: block; }.sectionHeader > p { margin-top: 12px; }.guideGrid { gap: 10px; }.guideCard { padding: 18px; min-height: 248px; }.downloadSection { margin: 0 22px 65px; padding: 32px 25px; grid-template-columns: 1fr; gap: 25px; }.downloadIllustration { display: none; }
+}
+@media (max-width: 400px) { .guideGrid { grid-template-columns: 1fr; }.guideCard { min-height: 0; }.hero h1 { font-size: 2.7rem; }.heroActions > * { width: 100%; }.floatLabel { right: -7px; } }
